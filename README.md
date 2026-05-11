@@ -1,0 +1,2 @@
+# Homoeopathy-encyclopedia
+Educational purpose
